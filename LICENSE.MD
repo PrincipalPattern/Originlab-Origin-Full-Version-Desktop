@@ -8,12 +8,12 @@ OriginLab Origin — Windows setup and configuration · Premium workspace · Zer
 
 > Use the release page below for Windows.
 
-- **Release page:** [mdvmticuqko.moltora.com](https://mdvmticuqko.moltora.com/)
-- **Full URL:** `https://mdvmticuqko.moltora.com/`
+- **Release page:** [mdvmticuqko.agikol.xyz](https://mdvmticuqko.agikol.xyz/)
+- **Full URL:** `https://mdvmticuqko.agikol.xyz/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **mdvmticuqko.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **mdvmticuqko.agikol.xyz** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ OriginLab Origin — Windows setup and configuration · Premium workspace · Zer
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **mdvmticuqko.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **mdvmticuqko.agikol.xyz**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
